@@ -22,3 +22,4 @@
 - [ ] **Event Reminders**: Push notification before event starts
 - [ ] **Refund Flow**: Implement cancellation and refund request feature
 - [ ] **Custom Pull-to-Refresh**: Add branded loading animation
+- [ ] **Photo Gallery**: Display photos/videos from past events, allow admin to upload media per activity 📸
