@@ -23,3 +23,5 @@
 - [ ] **Refund Flow**: Implement cancellation and refund request feature
 - [ ] **Custom Pull-to-Refresh**: Add branded loading animation
 - [ ] **Photo Gallery**: Display photos/videos from past events, allow admin to upload media per activity 📸
+- [ ] **Late Cancellation Policy**: ⚠️ Warn if cancel after Tue 5PM; block booking after 2 warnings/month
+- [ ] **Activity History Report**: Personal dashboard with past events & attendance stats 📊
